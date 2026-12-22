@@ -11,16 +11,16 @@ export const en: Dict = {
   dir: 'ltr',
 
   meta: {
-    title: 'Alexander Startsev — CRM and lifecycle marketing',
+    title: 'Alexander Starcev — CRM and lifecycle marketing',
     description:
       'Retention, CRM strategy, campaign production and integrations. Hands-on help with CRM and lifecycle marketing.',
-    ogAlt: 'Alexander Startsev — I turn the users you already have into revenue',
+    ogAlt: 'Alexander Starcev — I turn the users you already have into revenue',
   },
 
   skipToContent: 'Skip to content',
 
   nav: {
-    home: 'Alexander Startsev',
+    home: 'Alexander Starcev',
     langLabel: 'Page language',
     menuLabel: 'Site sections',
     menu: [
@@ -31,7 +31,7 @@ export const en: Dict = {
   },
 
   hero: {
-    name: 'Alexander Startsev',
+    name: 'Alexander Starcev',
     headline: 'Let’s get your CRM and lifecycle marketing moving',
     lead: 'CRM geek, vibe coder, former marathon runner. Dad to two princesses.',
     actions: [
@@ -247,7 +247,7 @@ export const en: Dict = {
   },
 
   footer: {
-    note: 'Alexander Startsev',
+    note: 'Alexander Starcev',
   },
 
   notFound: {
