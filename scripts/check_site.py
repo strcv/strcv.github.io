@@ -55,6 +55,9 @@ assert pages, 'Build the site first'
 titles, descriptions = set(), set()
 for path, page in pages.items():
     assert page.lang in ('ru', 'en'), f'{path}: missing language'
+    if page.lang == "en":
+        assert "Alexander Starcev" in page.title, f"{path}: check English name in title"
+        assert not re.search(r"\bAlexander\s+(?!Starcev\b)Star[a-z]+", path.read_text(), re.I), f"{path}: check surname spelling"
     assert page.h1 == 1, f'{path}: expected one h1'
     assert page.title and page.title not in titles, f'{path}: missing/duplicate title'
     assert page.description and page.description not in descriptions, f'{path}: missing/duplicate description'
