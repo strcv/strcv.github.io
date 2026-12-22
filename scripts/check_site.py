@@ -6,7 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path('dist')
-ORIGIN = 'https://strcv.github.io'
+ORIGIN = 'https://starcev.web.app'
 
 
 class Page(HTMLParser):
@@ -64,7 +64,7 @@ for path, page in pages.items():
     assert not re.search(r'\[(?:ссылка|уточнить|цифр|link|to confirm|no numbers|Telegram link)', ' '.join(page.text), re.I), f'{path}: editorial placeholder'
     for ref in page.refs:
         url = urlparse(urljoin(page.canonical, ref))
-        if url.scheme not in ('http', 'https') or url.netloc != 'strcv.github.io': continue
+        if url.scheme not in ('http', 'https') or url.netloc != 'starcev.web.app': continue
         target = resolve(url.geturl())
         assert target.is_file(), f'{path}: broken reference {ref}'
         if url.fragment and target in pages:

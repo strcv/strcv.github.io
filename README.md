@@ -1,7 +1,16 @@
 # Личный сайт Александра Старцева
 
 Astro, TypeScript, статическая сборка. Русская и английская главные, три парных кейса,
-русский раздел Watch Later. Адрес: https://strcv.github.io/.
+русский раздел Watch Later. Адрес сайта — https://starcev.web.app/.
+
+## Firebase Hosting
+
+Эта ветка содержит опубликованную версию для https://starcev.web.app/.
+Из корня проекта после установки зависимостей и входа в Firebase CLI выполните
+`pnpm deploy:firebase`. Команда проверит типы, соберёт сайт, проверит ссылки
+и опубликует только сайт `starcev` в проекте `strcv-personal-site`.
+Публикация на Firebase запускается вручную. GitHub Pages продолжает работать
+из ветки `main` по адресу https://strcv.github.io/.
 
 ## Работа с сайтом
 
